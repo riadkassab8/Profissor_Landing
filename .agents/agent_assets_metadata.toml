@@ -1,0 +1,32 @@
+uploads = []
+outputs = []
+
+[[generated]]
+id = "uy4R0Oi7Mb5r_qxtdsoV7"
+uri = "file://artifacts/teacher-landing/public/images/teacher.png"
+type = "image"
+title = "Professional portrait of male teacher"
+
+[[generated]]
+id = "NyGmrUjCiC5_zeAorE9wQ"
+uri = "file://artifacts/teacher-landing/public/images/testimonial-1.png"
+type = "image"
+title = "Portrait of a male student"
+
+[[generated]]
+id = "6rUM8IHbEjuKikE3gSBxn"
+uri = "file://artifacts/teacher-landing/public/images/testimonial-2.png"
+type = "image"
+title = "Portrait of a female parent"
+
+[[generated]]
+id = "NWsH91eNphq3FRetDXRqL"
+uri = "file://artifacts/teacher-landing/public/images/testimonial-3.png"
+type = "image"
+title = "Portrait of a female student"
+
+[[generated]]
+id = "s9ugie88SQpFr0MhIRKVU"
+uri = "file://artifacts/teacher-landing/public/images/testimonial-4.png"
+type = "image"
+title = "Portrait of a male parent"
